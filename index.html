@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>G. Ezhilarasan | Student Portfolio</title>
+
+  <style>
+
+    /* ===== Global Styling ===== */
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { font-family: Arial, sans-serif; background: #f4f4f9; color: #333; }
+
+    header { background: #6200ea; color: #fff; padding: 20px; text-align: center; }
+
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+
+    nav a:hover { text-decoration: underline; }
+
+    section { padding: 50px; text-align: center; }
+
+    
+
+    /* ===== About Section ===== */
+
+    #about img {
+
+      width: 150px; height: 150px; border-radius: 50%;
+
+      border: 3px solid #6200ea; margin-bottom: 15px;
+
+    }
+
+    #about h2 { margin: 10px 0; }
+
+    
+
+    /* ===== Skills ===== */
+
+    #skills ul { list-style: none; margin-top: 20px; }
+
+    #skills li {
+
+      display: inline-block; margin: 10px; padding: 10px 20px;
+
+      background: #6200ea; color: white; border-radius: 20px;
+
+    }
+
+    
+
+    /* ===== Projects ===== */
+
+    .project {
+
+      border: 1px solid #ccc; border-radius: 10px;
+
+      padding: 20px; margin: 20px auto; max-width: 500px;
+
+      background: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+    }
+
+    
+
+    /* ===== Contact ===== */
+
+    #contact a { color: #6200ea; text-decoration: none; }
+
+    #contact a:hover { text-decoration: underline; }
+
+    
+
+    /* ===== Footer ===== */
+
+    footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+
+    
+
+    /* ===== Animation ===== */
+
+    .fade-in { opacity: 0; transform: translateY(20px); transition: all 1s; }
+
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ===== Header ===== -->
+
+  <header>
+
+    <h1>G. Ezhilarasan</h1>
+
+    <p>Student | Web Developer Enthusiast</p>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- ===== About ===== -->
+
+  <section id="about" class="fade-in">
+
+    <img src="https://postimage.me/images/2025/09/05/WhatsApp-Image-2025-09-05-at-09.49.03_e1581a06.jpg" alt="G. Ezhilarasan">
+
+    <h2>About Me</h2>
+
+    <p>Hello! I am <b>G. Ezhilarasan</b>,  Photography is the art and practice of capturing and recording light to create images, using either traditional film or modern electronic sensors, to preserve moments, tell stories, and convey messages. Beyond its technical aspect of image creation, photography serves as a powerful medium for expressing emotions, preserving memories, and documenting reality, making it a significant tool in art, science, journalism, and everyday life. 
+
+       I love photography </p>
+
+  </section>
+
+  <!-- ===== Skills ===== -->
+
+  <section id="skills" class="fade-in">
+
+    <h2>My Skills</h2>
+
+    <ul>
+
+      <li>HTML & CSS</li>
+
+      <li>JavaScript</li>
+
+      <li>Python</li>
+
+      <li>C Programming</li>
+
+      <li>Problem Solving</li>
+
+    </ul>
+
+  </section>
+
+  <!-- ===== Projects ===== -->
+
+  <section id="projects" class="fade-in">
+
+    <h2>My Projects</h2>
+
+    <div class="project">
+
+      <img src="https://postimage.me/images/2025/09/05/download-2.jpeg" alt="" height="150" width="250">
+
+      <img src="https://postimage.me/images/2025/09/05/images.jpeg" alt="" height="150" width="250">
+
+     
+
+    </div>
+
+  </section>
+
+  <!-- ===== Contact ===== -->
+
+  <section id="contact" class="fade-in">
+
+    <h2>Contact Me</h2>
+
+    <p>Email: <a href="mailto:ezhilarasancs08@gmail.com.com">ezhilarasancs08@gmail.com</a></p>
+
+    <p>LinkedIn: <a href="#">linkedin.com/in/G. Ezhilarasan</a></p>
+
+  </section>
+
+  <!-- ===== Footer ===== -->
+
+  <footer>
+
+    <p>© 2025 G. Ezhilarasan | All Rights Reserved</p>
+
+  </footer>
+
+  <!-- ===== JavaScript for Animation ===== -->
+
+  <script>
+
+    const sections = document.querySelectorAll('.fade-in');
+
+    window.addEventListener('scroll', () => {
+
+      sections.forEach(sec => {
+
+        const position = sec.getBoundingClientRect().top;
+
+        if(position < window.innerHeight - 100) {
+
+          sec.classList.add('visible');
+
+        }
+
+      });
+
+    });
+
+  </script>
+
+</body>
+
+</html>
